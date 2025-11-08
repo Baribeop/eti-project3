@@ -1,0 +1,44 @@
+/* style for the body*/
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    background-color: #f0f0f0;
+}
+
+/* Style for the main heading */
+h1 {
+    color: #333;
+}
+
+/* Input field style */
+input {
+    padding: 8px;
+    font-size: 16px;
+    width: 180px;
+    margin-top: 10px;
+}
+
+/* Button style */
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    margin-left: 10px;
+    background-color: lightblue;
+    border: 1px solid #333;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Change color when mouse is on button */
+button:hover {
+    background-color: deepskyblue;
+    color: white;
+}
+
+/* Countdown number */
+#countdown {
+    font-size: 48px;
+    margin-top: 30px;
+    color: #333;
+}
